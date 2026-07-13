@@ -1,0 +1,47 @@
+:root{
+    --svetla: #f2f7fb;
+    --plava: #0e172f;
+    --zelena: #bedbdc;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+#main1 {
+    background-image: url("../img/slika.jpg");
+    height:700px;
+    width:100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#header #logo {
+  width: 100px;
+}
+
+#header #logo a {
+  width: 100px;
+}
+
+
+#header a{
+    color: var(--plava);
+}
+
+.slikalogo
+{
+    width:95%;
+}
+
+
+
+
